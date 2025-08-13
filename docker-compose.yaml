@@ -1,0 +1,8 @@
+services:
+  ssti-lab:
+    build: .
+    container_name: ssti-jinja2-lab
+    ports:
+      - "8030:8030"
+    environment:
+      - FLASK_ENV=development
